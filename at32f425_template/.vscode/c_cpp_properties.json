@@ -1,0 +1,30 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "C:/Leo/gcc_arm/GNU Arm Embedded Toolchain/10 2021.10/arm-none-eabi/include",
+                "${workspaceFolder}/project/inc",
+                "${workspaceFolder}/project/board",
+                "${workspaceFolder}/libraries/cmsis/cm4/core_support",
+                "${workspaceFolder}/libraries/cmsis/cm4/device_support",
+                "${workspaceFolder}/libraries/drivers/inc",
+                "${workspaceFolder}",
+                "${workspaceFolder}/libraries/cmsis/cm4/device_support"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE",
+                "AT_START_F425_V1",
+                "AT32F425R8T7",
+                "USE_STDPERIPH_DRIVER"
+            ],
+            "compilerPath": "C:/Leo/gcc_arm/GNU Arm Embedded Toolchain/10 2021.10/bin/arm-none-eabi-gcc.exe",
+            "cStandard": "gnu17",
+            "cppStandard": "gnu++14",
+            "intelliSenseMode": "gcc-x64"
+        }
+    ],
+    "version": 4
+}
